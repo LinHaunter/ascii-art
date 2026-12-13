@@ -1,0 +1,12 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="WindowBrush" Color="#23272C" />
+    <SolidColorBrush x:Key="RaisedBrush" Color="#2D3238" />
+    <SolidColorBrush x:Key="Raised2Brush" Color="#373D44" />
+    <SolidColorBrush x:Key="HoverBrush" Color="#434A52" />
+    <SolidColorBrush x:Key="SelectedBrush" Color="#4F5760" />
+    <SolidColorBrush x:Key="SteelBrush" Color="#8C959E" />
+    <SolidColorBrush x:Key="SteelHiBrush" Color="#B9C0C7" />
+    <SolidColorBrush x:Key="TextBrush" Color="#FFFFFF" />
+    <FontFamily x:Key="MonoFont">Cascadia Mono, Consolas, Segoe UI Symbol</FontFamily>
+</ResourceDictionary>

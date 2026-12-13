@@ -1,0 +1,31 @@
+Bloody|bloody.flf
+Nancyj|nancyj.flf
+Speed|speed.flf
+Stop|stop.flf
+Standard|standard.flf
+3-D|3-d.flf
+Cosmike|cosmike.flf
+Cosmic|cosmic.flf
+Basic|basic.flf
+Banner3-D|banner3-d.flf
+Doh|doh.flf
+Doom|doom.flf
+Epic|epic.flf
+Graffiti|graffiti.flf
+Ogre|ogre.flf
+Larry3D|larry3d.flf
+Roman|roman.flf
+Small|small.flf
+Puffy|puffy.flf
+Univers|univers.flf
+ANSI Regular|ansi-regular.flf
+ANSI Shadow|ansi-shadow.flf
+Acrobatic|acrobatic.flf
+Big Money NW|big-money-nw.flf
+Big Money NE|big-money-ne.flf
+Blocky|blocky.flf
+Caligraphy|caligraphy.flf
+Delta Corps Priest|delta-corps-priest.flf
+DOS Rebel|dos-rebel.flf
+Fire Font K|fire-font-k.flf
+Fire Font S|fire-font-s.flf

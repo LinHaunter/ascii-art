@@ -1,3 +1,4 @@
+using System.IO;
 using AsciiArt.Models;
 
 namespace AsciiArt.Services;

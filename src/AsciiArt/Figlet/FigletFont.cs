@@ -1,3 +1,5 @@
+using System.IO;
+
 namespace AsciiArt.Figlet;
 
 public sealed class FigletFont
